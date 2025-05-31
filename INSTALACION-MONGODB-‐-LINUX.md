@@ -15,6 +15,8 @@ MongoDB usa GPG para firmar sus paquetes. Por lo cual se debe instalar gnupg par
 
 ``sudo apt-get install gnupg``
 
+![imagen](https://github.com/user-attachments/assets/713a84e4-824e-42b2-8d48-a616efb76d29)
+
 
 ## PASO 3
 
