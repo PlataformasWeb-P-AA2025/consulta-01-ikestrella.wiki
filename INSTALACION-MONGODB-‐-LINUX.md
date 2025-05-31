@@ -22,7 +22,7 @@ MongoDB usa GPG para firmar sus paquetes. Por lo cual se debe instalar gnupg par
 
 Se debe importar la Clave Pública GPG de MongoDB, este sirve para verificar la autenticidad de los paquetes de MongoDB
 
-``wget -qO - https://www.mongodb.org/static/pgp/server-6.0.asc | sudo apt-key add -``
+``echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-8.0.gpg ] https://repo.mongodb.org/apt/ubuntu noble/mongodb-org/8.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-8.0.list``
 
 ![imagen](https://github.com/user-attachments/assets/2749ab70-a365-4bbe-a4ff-664c2811f7e7)
 
