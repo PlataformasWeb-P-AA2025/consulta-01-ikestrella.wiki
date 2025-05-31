@@ -6,7 +6,6 @@ Antes de instalar MongoDB es una buena práctica actualizar la lista de paquetes
 
 ``
 sudo apt-get update
-sudo apt-get upgrade
 ``
 
 
