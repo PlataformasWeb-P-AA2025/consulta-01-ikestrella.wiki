@@ -24,6 +24,8 @@ Se debe importar la Clave Pública GPG de MongoDB, este sirve para verificar la 
 
 ``wget -qO - https://www.mongodb.org/static/pgp/server-6.0.asc | sudo apt-key add -``
 
+![imagen](https://github.com/user-attachments/assets/2749ab70-a365-4bbe-a4ff-664c2811f7e7)
+
 
 ## PASO 4
 
