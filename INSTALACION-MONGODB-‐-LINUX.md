@@ -62,3 +62,34 @@ Instalar la última versión de MongoDB
 ![imagen](https://github.com/user-attachments/assets/1f92ffe4-67ca-4c6a-b2e3-a99e3c87f6cd)
 
 
+# COMANDOS MONGODB SHELL
+
+## Iniciar Mongo
+
+El siguiente comando con start inicia el servicio de mongo en el terminal
+
+``sudo systemctl start mongod`` 
+
+
+## Verificar Estado
+
+Para verificar el estado del servicio
+
+``sudo systemctl status mongod``
+
+![imagen](https://github.com/user-attachments/assets/df969bb4-7010-4f9b-98ad-64b9fc5fa4c8)
+
+
+## Shell mongo
+
+Desde la terminal se debe usar
+
+``mongosh``
+
+![imagen](https://github.com/user-attachments/assets/0c2f1632-127a-43fe-87e2-6e63ecf75a51)
+
+
+### Para mas comandos para el shell se encuentran en el siguiente link:
+  
+[COMANDOS MONGO SHELL](https://www.mongodb.com/docs/mongodb-shell/run-commands/)
+
